@@ -14,8 +14,8 @@ Se publica una lección nueva cada dos días. La guía de uso del repositorio, l
 
 ## Estado de las lecciones
 
-- **Listas:** lecciones 01, 02, 03, 04, 05 y 06.
-- **En preparación:** lecciones 07 a 14.
+- **Listas:** lecciones 01, 02, 03, 04, 05, 06 y 07.
+- **En preparación:** lecciones 08 a 14.
 
 ## Bloque 1. Primeros pasos en la terminal
 
@@ -65,7 +65,7 @@ Al terminar, el alumno sabrá guardar los resultados de un comando en un archivo
 
 Requisito previo: lecciones 01 a 06.
 
-### 07. Variables y entorno — En preparación
+### 07. Variables y entorno — Lista
 
 Crear y usar variables, entender qué es `$PATH` y por qué la shell encuentra unos comandos y otros no, guardar valores con `export` y guardar la configuración en `.bashrc` o en `.zshrc`, según la shell.
 

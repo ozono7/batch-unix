@@ -14,8 +14,8 @@ Se publica una lección nueva cada dos días. La guía de uso del repositorio, l
 
 ## Estado de las lecciones
 
-- **Listas:** lecciones 01, 02, 03, 04, 05, 06 y 07.
-- **En preparación:** lecciones 08 a 14.
+- **Listas:** lecciones 01, 02, 03, 04, 05, 06, 07 y 08.
+- **En preparación:** lecciones 09 a 14.
 
 ## Bloque 1. Primeros pasos en la terminal
 
@@ -71,7 +71,7 @@ Crear y usar variables, entender qué es `$PATH` y por qué la shell encuentra u
 
 Al terminar, el alumno sabrá guardar un valor en una variable y usarlo en un comando, añadir una carpeta al `$PATH` y guardar su configuración para que se cargue cada vez que abre la terminal.
 
-### 08. Primer script `.sh` — En preparación
+### 08. Primer script `.sh` — Lista
 
 Escribir un script con su shebang, darle permiso de ejecución con `chmod +x`, correrlo como `./script.sh` y recibir datos con los argumentos `$1` y `$2`.
 
